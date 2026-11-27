@@ -3,6 +3,7 @@ lua = "latest"
 node = "latest"
 "npm:yarn" = "latest"
 "npm:pnpm" = "latest"
+"npm:live-server" = "latest"
 
 [env]
 _.path = { path = [

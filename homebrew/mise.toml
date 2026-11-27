@@ -45,6 +45,8 @@
 "brew-cask:betterdisplay" = "latest"
 "brew-cask:chatgpt" = "latest"
 "brew-cask:codex" = "latest"
+"brew-cask:claude" = "latest"
+"brew-cask:claude-code" = "latest"
 "brew-cask:dbeaver-community" = "latest"
 "brew-cask:deepl" = "latest"
 "brew-cask:figma" = "latest"
