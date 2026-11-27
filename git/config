@@ -15,7 +15,7 @@
   navigate = true
   line-numbers = true
   side-by-side = false
-  features = tokyonight-moon
+  features = tokyonight-night
 [init]
   defaultBranch = main
 [commit]
