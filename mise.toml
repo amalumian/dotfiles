@@ -15,7 +15,6 @@ include = ["homebrew/mise.toml"]
 "~/.codex/themes/tokyonight_night.tmTheme" = "codex/themes/tokyonight_night.tmTheme"
 "~/.config/bat" = "bat"
 "~/.config/btop" = "btop"
-"~/.config/ghostty" = "ghostty"
 "~/.config/lazygit" = "lazygit"
 "~/.config/mise" = "mise"
 "~/.config/nvim" = "nvim"
@@ -24,8 +23,6 @@ include = ["homebrew/mise.toml"]
 "~/.gitconfig.delta" = "git/delta"
 "~/.gnupg/gpg.conf" = { source = "gnupg/gpg.conf", mode = "copy", permissions = "0600" }
 "~/.gnupg/gpg-agent.conf" = { source = "gnupg/gpg-agent.conf", mode = "copy", permissions = "0600" }
-"~/.starship.toml" = "starship/starship.toml"
-"~/.tmux.conf" = "tmux/tmux.conf"
 "~/.zshrc" = "zsh/zshrc"
 
 [bootstrap.macos.defaults."com.apple.HIToolbox"]
