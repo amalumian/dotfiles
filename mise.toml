@@ -16,7 +16,6 @@ include = ["homebrew/mise.toml"]
 "~/.config/bat" = "bat"
 "~/.config/btop" = "btop"
 "~/.config/ghostty" = "ghostty"
-"~/.config/karabiner/karabiner.json" = { source = "karabiner/karabiner.json", mode = "copy" }
 "~/.config/lazygit" = "lazygit"
 "~/.config/mise" = "mise"
 "~/.config/nvim" = "nvim"
