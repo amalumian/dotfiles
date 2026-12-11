@@ -15,7 +15,7 @@
   navigate = true
   line-numbers = true
   side-by-side = false
-  features = tokyonight-night
+  features = rose-pine
 [init]
   defaultBranch = main
 [commit]

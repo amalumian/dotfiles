@@ -1,10 +1,11 @@
 return {
   { "folke/lazy.nvim", version = false },
+  { "rose-pine/neovim", name = "rose-pine" },
   {
     "LazyVim/LazyVim",
     version = false,
     opts = {
-      colorscheme = "tokyonight-night",
+      colorscheme = "rose-pine-main",
     },
   },
 }

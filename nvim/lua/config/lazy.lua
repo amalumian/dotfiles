@@ -24,7 +24,7 @@ require("lazy").setup({
     version = false,
   },
   install = {
-    colorscheme = { "tokyonight-night", "habamax" },
+    colorscheme = { "rose-pine-main", "habamax" },
   },
   checker = {
     enabled = true,
