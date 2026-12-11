@@ -15,7 +15,7 @@
   navigate = true
   line-numbers = true
   side-by-side = false
-  features = rose-pine
+  features = catppuccin-macchiato
 [init]
   defaultBranch = main
 [commit]

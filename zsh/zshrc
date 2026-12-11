@@ -11,7 +11,7 @@ eval "$("$HOME/.local/bin/mise" activate zsh)"
 
 # bat
 export PAGER="bat"
-export BAT_THEME="Rose-Pine"
+export BAT_THEME="Catppuccin Macchiato"
 
 # Oh My Zsh
 export ZSH="$HOME/.oh-my-zsh"

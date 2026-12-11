@@ -4,4 +4,4 @@ gui:
   nerdFontsVersion: "3"
 git:
   diffRenderers:
-    - command: delta --paging=never --{{colorScheme}} --features={{colorScheme}} --syntax-theme=none
+    - command: delta --dark --paging=never
