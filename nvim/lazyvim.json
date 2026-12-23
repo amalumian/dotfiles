@@ -12,6 +12,7 @@
     "lazyvim.plugins.extras.lang.helm",
     "lazyvim.plugins.extras.lang.json",
     "lazyvim.plugins.extras.lang.markdown",
+    "lazyvim.plugins.extras.lang.python",
     "lazyvim.plugins.extras.lang.sql",
     "lazyvim.plugins.extras.lang.tex",
     "lazyvim.plugins.extras.lang.toml",
@@ -24,7 +25,7 @@
   ],
   "install_version": 8,
   "news": {
-    "NEWS.md": "11866"
+    "NEWS.md": "12201"
   },
   "version": 8
 }

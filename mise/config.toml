@@ -1,6 +1,7 @@
 [tools]
 lua = "latest"
 node = "latest"
+python = "latest"
 "npm:yarn" = "latest"
 "npm:pnpm" = "latest"
 "npm:live-server" = "latest"
