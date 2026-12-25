@@ -22,6 +22,7 @@
 "brew:markdownlint-cli2" = "latest"
 "brew:mermaid-cli" = "latest"
 "brew:neovim" = "latest"
+"brew:ollama" = "latest"
 "brew:pandoc" = "latest"
 "brew:pgcli" = "latest"
 "brew:pinentry-mac" = "latest"
