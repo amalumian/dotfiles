@@ -3,6 +3,8 @@
 "brew:bat" = "latest"
 "brew:btop" = "latest"
 "brew:cloc" = "latest"
+"brew:colima" = "latest"
+"brew:docker-compose" = "latest"
 "brew:docker" = "latest"
 "brew:fastfetch" = "latest"
 "brew:fd" = "latest"
