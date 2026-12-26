@@ -2,6 +2,7 @@
 lua = "latest"
 node = "latest"
 python = "latest"
+uv = "latest"
 "npm:yarn" = "latest"
 "npm:pnpm" = "latest"
 "npm:live-server" = "latest"
