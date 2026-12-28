@@ -13,7 +13,6 @@ include = ["homebrew/mise.toml"]
 
 [dotfiles]
 "~/.config/bat" = "bat"
-"~/.config/btop" = "btop"
 "~/.config/lazygit" = "lazygit"
 "~/.config/mise" = "mise"
 "~/.config/nvim" = "nvim"
